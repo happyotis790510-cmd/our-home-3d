@@ -83,7 +83,7 @@ document.getElementById('helpTxt').innerHTML = matchMedia('(pointer:coarse)').ma
   ? '左下搖桿走路，右邊畫面用手指拖曳轉頭，兩指捏合可以縮放視野。<br>下面按鈕直接跳到各房間，也可以點右上小地圖瞬移。'
   : 'W A S D 或方向鍵走路，按住滑鼠拖曳轉頭，滾輪縮放視野。<br>下面按鈕直接跳到各房間，也可以點右上小地圖瞬移。';
 </script>
-<script>// 我們家  renovated layout — meters, x → east (plan right), z → south (plan down)
+<script>// 我們家 renovated layout — meters, x → east (plan right), z → south (plan down)
 const P = Math.PI;
 window.LAYOUTS = {};
 window.LAYOUTS.a = {
@@ -155,8 +155,6 @@ window.LAYOUTS.a = {
     ['picture', .03, 1.55, 2.2, P / 2, .9, .6],
     // dining: table pulled west so the route to the bedrooms and the kitchen stays open
     ['dining', 2.25, 4.85, 0], ['pendant', 2.25, 4.85], ['picture', .03, 1.5, 5.2, P / 2, .45, .6],
-    // twin stroller parks open at the bedroom-hall mouth
-    ['strollerBay', 4.45, 4.98, 0, .9, 1.05],
     // entry: full-height shoe cabinet on the kitchen-side wall; bench + mirror on the west wall, meter box & intercom kept clear
     ['shoeCab', 1.25, 7.375, -P / 2, 1.35, 0], ['bench', .24, 8.2, P / 2, .6, .32], ['mirror', .07, 7.52, P / 2, .45, 1.5],
     ['elecBox', .08, 8.15, P / 2], ['intercom', .1, 8.72, P / 2], ['ceilLamp', .78, 7.8, .15, .9],
@@ -226,7 +224,7 @@ window.LAYOUTS.a = {
 window.LAYOUT_VARIANT = /(^|[?&#])v=b\b/.test(location.search + location.hash) ? 'b' : 'a';
 window.LAYOUT = window.LAYOUTS[window.LAYOUT_VARIANT];
 
-window.LAYOUTS.a.lm={"S": 2048, "charts": 3613, "scale": 3.872262477874756, "eref": 0.33741846680641174, "url": "lm.png"};
+window.LAYOUTS.a.lm={"S": 2048, "charts": 3535, "scale": 3.3628976345062256, "eref": 0.3485714793205261, "url": "lm.png"};
 window.LAYOUTS.b.lm={"S": 2048, "charts": 3255, "scale": 3.6999082565307617, "eref": 0.3172340989112854, "url": "lm_b.png"};</script>
 <script>
 (()=>{const m3=document.getElementById('m3d'),mc=document.getElementById('mcmp'),rn=document.getElementById('reno');
